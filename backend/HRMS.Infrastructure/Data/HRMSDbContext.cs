@@ -1,6 +1,7 @@
 using HRMS.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using System.Reflection;
+using HRMS.Domain.Enums;
 
 namespace HRMS.Infrastructure.Data
 {
@@ -25,6 +26,8 @@ namespace HRMS.Infrastructure.Data
         public DbSet<EmployeeContract> EmployeeContracts { get; set; }
         public DbSet<EmployeeBankAccount> EmployeeBankAccounts { get; set; }
         public DbSet<EmployeeEmergencyContact> EmployeeEmergencyContacts { get; set; }
+        public DbSet<JobAssignment> JobAssignments { get; set; }
+        public DbSet<TaskUpdate> TaskUpdates { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -146,6 +149,10 @@ namespace HRMS.Infrastructure.Data
                 .HasOne(ec => ec.Employee)
                 .WithMany(e => e.Contracts)
                 .HasForeignKey(ec => ec.EmployeeId);
+
+            modelBuilder.Entity<EmployeeContract>()
+                .Property(ec => ec.BasicSalary)
+                .HasColumnType("decimal(18,2)");
             
             // EmployeeBankAccount: Employee relationship
             modelBuilder.Entity<EmployeeBankAccount>()
@@ -158,6 +165,24 @@ namespace HRMS.Infrastructure.Data
                 .HasOne(eec => eec.Employee)
                 .WithMany(e => e.EmergencyContacts)
                 .HasForeignKey(eec => eec.EmployeeId);
+
+            // JobAssignment configurations
+            modelBuilder.Entity<JobAssignment>()
+                .HasOne(ja => ja.Employee)
+                .WithMany()
+                .HasForeignKey(ja => ja.EmployeeId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<JobAssignment>()
+                .HasOne(ja => ja.Manager)
+                .WithMany()
+                .HasForeignKey(ja => ja.ManagerId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<TaskUpdate>()
+                .HasOne(tu => tu.JobAssignment)
+                .WithMany(ja => ja.Updates)
+                .HasForeignKey(tu => tu.JobAssignmentId);
         }
     }
 }

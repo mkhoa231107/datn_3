@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\DATN_2\\backend\\HRMS.API\\HRMS.API.csproj": {}
+    "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.API\\HRMS.API.csproj": {}
   },
   "projects": {
-    "D:\\DATN_2\\backend\\HRMS.API\\HRMS.API.csproj": {
+    "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.API\\HRMS.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DATN_2\\backend\\HRMS.API\\HRMS.API.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.API\\HRMS.API.csproj",
         "projectName": "HRMS.API",
-        "projectPath": "D:\\DATN_2\\backend\\HRMS.API\\HRMS.API.csproj",
-        "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\DATN_2\\backend\\HRMS.API\\obj\\",
+        "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.API\\HRMS.API.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Acer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,17 +26,18 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj": {
-                "projectPath": "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj"
+              "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj": {
+                "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj"
               },
-              "D:\\DATN_2\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj": {
-                "projectPath": "D:\\DATN_2\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj"
+              "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj"
               }
             }
           }
@@ -51,7 +52,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -62,6 +63,10 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[8.0.0, )"
+            },
+            "MiniWord": {
+              "target": "Package",
+              "version": "[0.9.2, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
@@ -79,6 +84,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -87,24 +110,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj": {
+    "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj",
         "projectName": "HRMS.Application",
-        "projectPath": "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj",
-        "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\DATN_2\\backend\\HRMS.Application\\obj\\",
+        "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Acer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -113,14 +136,15 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj": {
-                "projectPath": "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj"
+              "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj": {
+                "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj"
               }
             }
           }
@@ -135,7 +159,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -165,29 +189,43 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj": {
+    "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj",
         "projectName": "HRMS.Domain",
-        "projectPath": "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj",
-        "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\DATN_2\\backend\\HRMS.Domain\\obj\\",
+        "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Acer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -196,6 +234,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -214,7 +253,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -230,29 +269,43 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\DATN_2\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj": {
+    "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DATN_2\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj",
         "projectName": "HRMS.Infrastructure",
-        "projectPath": "D:\\DATN_2\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\DATN_2\\backend\\HRMS.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Infrastructure\\HRMS.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Acer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -261,17 +314,18 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj": {
-                "projectPath": "D:\\DATN_2\\backend\\HRMS.Application\\HRMS.Application.csproj"
+              "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj": {
+                "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Application\\HRMS.Application.csproj"
               },
-              "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj": {
-                "projectPath": "D:\\DATN_2\\backend\\HRMS.Domain\\HRMS.Domain.csproj"
+              "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj": {
+                "projectPath": "C:\\Users\\Admin\\Downloads\\HRMS\\backend\\HRMS.Domain\\HRMS.Domain.csproj"
               }
             }
           }
@@ -286,7 +340,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -310,6 +364,10 @@
               "target": "Package",
               "version": "[8.0.0, )"
             },
+            "MiniWord": {
+              "target": "Package",
+              "version": "[0.9.2, )"
+            },
             "System.IdentityModel.Tokens.Jwt": {
               "target": "Package",
               "version": "[8.0.0, )"
@@ -326,12 +384,26 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

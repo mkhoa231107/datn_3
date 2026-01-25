@@ -17,7 +17,8 @@ namespace HRMS.Infrastructure.Seeders
                 var roles = new List<Role>
                 {
                     new Role { RoleName = "Admin", Description = "Administrator - Full system access" },
-                    new Role { RoleName = "Employee", Description = "Employee - Access to personal modules" }
+                    new Role { RoleName = "Employee", Description = "Employee - Access to personal modules" },
+                    new Role { RoleName = "HrAdmin", Description = "HR Administrator - Manage contracts and employees" }
                 };
 
                 await context.Roles.AddRangeAsync(roles);

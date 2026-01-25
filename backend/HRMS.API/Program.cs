@@ -50,10 +50,11 @@ builder.Services.AddAuthentication(options =>
 
 builder.Services.AddAuthorization();
 
-// ========================================
 // DEPENDENCY INJECTION - SERVICE LAYER
 // ========================================
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IContractService, ContractService>();
+builder.Services.AddScoped<IJobService, JobService>();
 
 // ========================================
 // CORS CONFIGURATION
@@ -152,9 +153,9 @@ using (var scope = app.Services.CreateScope())
     {
         Console.WriteLine("🔄 Starting database initialization...");
         var context = services.GetRequiredService<HRMSDbContext>();
-        // context.Database.Migrate(); // Commented out to prevent Error 2714 on existing DB
-        Console.WriteLine("✅ Migrations applied successfully (Skipped runtime check)");
-        
+        context.Database.Migrate();
+        Console.WriteLine("✅ Migrations applied successfully");
+
         Console.WriteLine("🌱 Starting data seeding...");
         await DbInitializer.InitializeAsync(context); // Seed data
         Console.WriteLine("✅ Data seeding completed successfully!");
