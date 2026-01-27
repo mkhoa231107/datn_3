@@ -1,0 +1,35 @@
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.deps.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.AssemblyInfoInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.AssemblyInfo.cs
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.csproj.CoreCompileInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.sourcelink.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\refint\HRMS.Domain.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\ref\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.deps.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.AssemblyInfo.cs
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.sourcelink.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\refint\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Domain\obj\Debug\net8.0\ref\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.deps.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\bin\Debug\net8.0\HRMS.Domain.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.AssemblyInfoInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.AssemblyInfo.cs
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.csproj.CoreCompileInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\refint\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\HRMS.Domain.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Domain\obj\Debug\net8.0\ref\HRMS.Domain.dll

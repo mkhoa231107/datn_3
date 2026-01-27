@@ -1,0 +1,47 @@
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.deps.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Domain.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.csproj.AssemblyReference.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.AssemblyInfoInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.AssemblyInfo.cs
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.csproj.CoreCompileInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.sourcelink.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.App.83A5D7FA.Up2Date
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\refint\HRMS.Application.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Application\obj\Debug\net8.0\ref\HRMS.Application.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.deps.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.AssemblyInfo.cs
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.sourcelink.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.App.83A5D7FA.Up2Date
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\refint\HRMS.Application.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Application\obj\Debug\net8.0\ref\HRMS.Application.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.deps.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Application.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\bin\Debug\net8.0\HRMS.Domain.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.csproj.AssemblyReference.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.AssemblyInfoInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.AssemblyInfo.cs
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.csproj.CoreCompileInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.App.83A5D7FA.Up2Date
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\refint\HRMS.Application.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\HRMS.Application.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Application\obj\Debug\net8.0\ref\HRMS.Application.dll

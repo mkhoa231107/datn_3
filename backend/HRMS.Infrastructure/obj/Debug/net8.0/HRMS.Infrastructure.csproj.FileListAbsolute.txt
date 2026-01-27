@@ -1,0 +1,59 @@
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.csproj.AssemblyReference.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.AssemblyInfoInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.AssemblyInfo.cs
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.sourcelink.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.deps.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.runtimeconfig.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Application.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Domain.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Application.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Inf.BA81F186.Up2Date
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\refint\HRMS.Infrastructure.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.genruntimeconfig.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\ref\HRMS.Infrastructure.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.AssemblyInfo.cs
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.sourcelink.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.deps.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.runtimeconfig.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Application.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Application.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Inf.BA81F186.Up2Date
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\refint\HRMS.Infrastructure.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.genruntimeconfig.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.Infrastructure\obj\Debug\net8.0\ref\HRMS.Infrastructure.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.deps.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.runtimeconfig.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Infrastructure.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Application.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Domain.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\bin\Debug\net8.0\HRMS.Application.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.csproj.AssemblyReference.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.AssemblyInfoInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.AssemblyInfo.cs
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Inf.BA81F186.Up2Date
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\refint\HRMS.Infrastructure.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\HRMS.Infrastructure.genruntimeconfig.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.Infrastructure\obj\Debug\net8.0\ref\HRMS.Infrastructure.dll

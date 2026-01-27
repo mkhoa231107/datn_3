@@ -1,0 +1,723 @@
+Using launch settings from D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\Properties\launchSettings.json...
+🔄 Starting database initialization...
+warn: Microsoft.EntityFrameworkCore.Model.Validation[30000]
+      No store type was specified for the decimal property 'EvaluationScore' on entity type 'JobAssignment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [MigrationId], [ProductVersion]
+      FROM [__EFMigrationsHistory]
+      ORDER BY [MigrationId];
+info: Microsoft.EntityFrameworkCore.Migrations[20405]
+      No migrations were applied. The database is already up to date.
+✅ Migrations applied successfully
+🌱 Starting data seeding...
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Roles] AS [r]) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Permissions] AS [p]) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [RolePermissions] AS [r]) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[Description], [r].[RoleName]
+      FROM [Roles] AS [r]
+      WHERE [r].[RoleName] = N'Admin'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = N'admin'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[Description], [r].[RoleName]
+      FROM [Roles] AS [r]
+      WHERE [r].[RoleName] = N'Employee'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Users] AS [u]
+              WHERE [u].[Username] = @__username_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Users] AS [u]
+              WHERE [u].[Username] = @__username_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Users] AS [u]
+              WHERE [u].[Username] = @__username_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+📋 OrganizationSeeder: Starting...
+📋 Step 1: Creating Organization...
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [o].[Id], [o].[Address], [o].[CreatedAt], [o].[Email], [o].[IsActive], [o].[OrganizationCode], [o].[OrganizationName], [o].[Phone], [o].[TaxCode], [o].[UpdatedAt], [o].[Website]
+      FROM [Organizations] AS [o]
+      WHERE [o].[OrganizationCode] = N'TECHVN'
+ℹ️ Organization already exists, skipping...
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Departments] AS [d]
+              WHERE [d].[DepartmentCode] = @__code_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Departments] AS [d]
+              WHERE [d].[DepartmentCode] = @__code_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Departments] AS [d]
+              WHERE [d].[DepartmentCode] = @__code_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Departments] AS [d]
+              WHERE [d].[DepartmentCode] = @__code_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Departments] AS [d]
+              WHERE [d].[DepartmentCode] = @__code_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[Id], [d].[CreatedAt], [d].[DepartmentCode], [d].[DepartmentName], [d].[Description], [d].[IsActive], [d].[ManagerId], [d].[OrganizationId], [d].[ParentDepartmentId], [d].[UpdatedAt]
+      FROM [Departments] AS [d]
+      WHERE [d].[DepartmentCode] = @__code_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[Id], [d].[CreatedAt], [d].[DepartmentCode], [d].[DepartmentName], [d].[Description], [d].[IsActive], [d].[ManagerId], [d].[OrganizationId], [d].[ParentDepartmentId], [d].[UpdatedAt]
+      FROM [Departments] AS [d]
+      WHERE [d].[DepartmentCode] = @__code_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[Id], [d].[CreatedAt], [d].[DepartmentCode], [d].[DepartmentName], [d].[Description], [d].[IsActive], [d].[ManagerId], [d].[OrganizationId], [d].[ParentDepartmentId], [d].[UpdatedAt]
+      FROM [Departments] AS [d]
+      WHERE [d].[DepartmentCode] = @__code_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[Id], [d].[CreatedAt], [d].[DepartmentCode], [d].[DepartmentName], [d].[Description], [d].[IsActive], [d].[ManagerId], [d].[OrganizationId], [d].[ParentDepartmentId], [d].[UpdatedAt]
+      FROM [Departments] AS [d]
+      WHERE [d].[DepartmentCode] = @__code_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__code_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[Id], [d].[CreatedAt], [d].[DepartmentCode], [d].[DepartmentName], [d].[Description], [d].[IsActive], [d].[ManagerId], [d].[OrganizationId], [d].[ParentDepartmentId], [d].[UpdatedAt]
+      FROM [Departments] AS [d]
+      WHERE [d].[DepartmentCode] = @__code_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Positions] AS [p]
+              WHERE [p].[PositionCode] = @__posCode_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__posCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[CreatedAt], [p].[DepartmentId], [p].[Description], [p].[IsActive], [p].[Level], [p].[PositionCode], [p].[PositionName], [p].[UpdatedAt]
+      FROM [Positions] AS [p]
+      WHERE [p].[PositionCode] = @__posCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[Description], [r].[RoleName]
+      FROM [Roles] AS [r]
+      WHERE [r].[RoleName] = N'Admin'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[Description], [r].[RoleName]
+      FROM [Roles] AS [r]
+      WHERE [r].[RoleName] = N'Employee'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[Description], [r].[RoleName]
+      FROM [Roles] AS [r]
+      WHERE [r].[RoleName] = N'DeptManager'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__empData_Item1_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [Employees] AS [e]
+              WHERE [e].[EmployeeCode] = @__empData_Item1_0) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__empCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [e].[Id], [e].[Address], [e].[Avatar], [e].[CreatedAt], [e].[CurrentAddress], [e].[DateOfBirth], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[FullName], [e].[Gender], [e].[IdentityDate], [e].[IdentityNumber], [e].[IdentityPlace], [e].[JoinDate], [e].[LeaveDate], [e].[ManagerId], [e].[OrganizationId], [e].[Phone], [e].[PositionId], [e].[SocialInsuranceNumber], [e].[Status], [e].[TaxCode], [e].[UpdatedAt], [e].[UserId]
+      FROM [Employees] AS [e]
+      WHERE [e].[EmployeeCode] = @__empCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__empCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [e].[Id], [e].[Address], [e].[Avatar], [e].[CreatedAt], [e].[CurrentAddress], [e].[DateOfBirth], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[FullName], [e].[Gender], [e].[IdentityDate], [e].[IdentityNumber], [e].[IdentityPlace], [e].[JoinDate], [e].[LeaveDate], [e].[ManagerId], [e].[OrganizationId], [e].[Phone], [e].[PositionId], [e].[SocialInsuranceNumber], [e].[Status], [e].[TaxCode], [e].[UpdatedAt], [e].[UserId]
+      FROM [Employees] AS [e]
+      WHERE [e].[EmployeeCode] = @__empCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [e].[Id], [e].[Address], [e].[Avatar], [e].[CreatedAt], [e].[CurrentAddress], [e].[DateOfBirth], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[FullName], [e].[Gender], [e].[IdentityDate], [e].[IdentityNumber], [e].[IdentityPlace], [e].[JoinDate], [e].[LeaveDate], [e].[ManagerId], [e].[OrganizationId], [e].[Phone], [e].[PositionId], [e].[SocialInsuranceNumber], [e].[Status], [e].[TaxCode], [e].[UpdatedAt], [e].[UserId]
+      FROM [Employees] AS [e]
+      WHERE [e].[EmployeeCode] = @__empCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [e].[Id], [e].[Address], [e].[Avatar], [e].[CreatedAt], [e].[CurrentAddress], [e].[DateOfBirth], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[FullName], [e].[Gender], [e].[IdentityDate], [e].[IdentityNumber], [e].[IdentityPlace], [e].[JoinDate], [e].[LeaveDate], [e].[ManagerId], [e].[OrganizationId], [e].[Phone], [e].[PositionId], [e].[SocialInsuranceNumber], [e].[Status], [e].[TaxCode], [e].[UpdatedAt], [e].[UserId]
+      FROM [Employees] AS [e]
+      WHERE [e].[EmployeeCode] = @__empCode_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__empCode_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [e].[Id], [e].[Address], [e].[Avatar], [e].[CreatedAt], [e].[CurrentAddress], [e].[DateOfBirth], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[FullName], [e].[Gender], [e].[IdentityDate], [e].[IdentityNumber], [e].[IdentityPlace], [e].[JoinDate], [e].[LeaveDate], [e].[ManagerId], [e].[OrganizationId], [e].[Phone], [e].[PositionId], [e].[SocialInsuranceNumber], [e].[Status], [e].[TaxCode], [e].[UpdatedAt], [e].[UserId]
+      FROM [Employees] AS [e]
+      WHERE [e].[EmployeeCode] = @__empCode_0
+✅ Organization data seeded successfully!
+✅ Data seeding completed successfully!
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5052
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\datn_3-main (1)\datn_3-main\backend\HRMS.API

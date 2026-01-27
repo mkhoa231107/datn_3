@@ -1,0 +1,466 @@
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.AssemblyReference.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.AssemblyInfoInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.AssemblyInfo.cs
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.CoreCompileInputs.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.MvcApplicationPartsAssemblyInfo.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.sourcelink.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\appsettings.Development.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\appsettings.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.staticwebassets.runtime.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.staticwebassets.endpoints.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.exe
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.deps.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.runtimeconfig.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\AutoMapper.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Azure.Core.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\FluentValidation.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Humanizer.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\MiniWord.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Application.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Domain.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Infrastructure.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Application.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Infrastructure.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\scopedcss\bundle\HRMS.API.styles.css
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\swae.build.ex.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.Up2Date
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\refint\HRMS.API.dll
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.pdb
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.genruntimeconfig.cache
+C:\FPT_polytechnic\HRMS\backend\HRMS.API\obj\Debug\net8.0\ref\HRMS.API.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.staticwebassets.endpoints.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.staticwebassets.runtime.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.exe
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.deps.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.runtimeconfig.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\MiniWord.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Application.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Domain.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Infrastructure.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Application.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Infrastructure.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\bin\Debug\net8.0\HRMS.Domain.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.AssemblyInfo.cs
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.sourcelink.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\scopedcss\bundle\HRMS.API.styles.css
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.Up2Date
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\refint\HRMS.API.dll
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.pdb
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.genruntimeconfig.cache
+C:\Users\Admin\Downloads\HRMS\backend\HRMS.API\obj\Debug\net8.0\ref\HRMS.API.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\appsettings.Development.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\appsettings.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.staticwebassets.runtime.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.staticwebassets.endpoints.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.exe
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.deps.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.runtimeconfig.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.API.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\AutoMapper.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Azure.Core.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Azure.Identity.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\FluentValidation.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Humanizer.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\MiniWord.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.CodeDom.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.Application.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.Domain.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.Infrastructure.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.Application.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.Infrastructure.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\bin\Debug\net8.0\HRMS.Domain.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.AssemblyReference.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.AssemblyInfoInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.AssemblyInfo.cs
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.CoreCompileInputs.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.MvcApplicationPartsAssemblyInfo.cs
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.MvcApplicationPartsAssemblyInfo.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\scopedcss\bundle\HRMS.API.styles.css
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.csproj.Up2Date
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\refint\HRMS.API.dll
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.pdb
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\HRMS.API.genruntimeconfig.cache
+D:\datn_3-main (1)\datn_3-main\backend\HRMS.API\obj\Debug\net8.0\ref\HRMS.API.dll
